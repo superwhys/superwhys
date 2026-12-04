@@ -14,11 +14,11 @@
   </style>
   <text x="24" y="36" class="title">Most used languages</text>
   <clipPath id="bar"><rect x="24" y="54" width="372" height="8" rx="4" /></clipPath>
-  <g clip-path="url(#bar)"><rect x="24" y="54" width="133.38726937768607" height="8" fill="#41B883" />
-  <rect x="157.38726937768607" y="54" width="125.47716604623156" height="8" fill="#00ADD8" />
-  <rect x="282.8644354239176" y="54" width="86.43408933623608" height="8" fill="#3178C6" />
-  <rect x="369.29852476015367" y="54" width="14.00848170041262" height="8" fill="#563D7C" />
-  <rect x="383.3070064605663" y="54" width="12.692993539433669" height="8" fill="#E34C26" /></g>
+  <g clip-path="url(#bar)"><rect x="24" y="54" width="133.446462359342" height="8" fill="#41B883" />
+  <rect x="157.446462359342" y="54" width="125.43754839768604" height="8" fill="#00ADD8" />
+  <rect x="282.884010757028" y="54" width="86.42294461799392" height="8" fill="#3178C6" />
+  <rect x="369.30695537502197" y="54" width="14.004058719545657" height="8" fill="#563D7C" />
+  <rect x="383.3110140945676" y="54" width="12.688985905432355" height="8" fill="#E34C26" /></g>
   <circle cx="28" cy="87" r="5" fill="#41B883" />
   <text x="40" y="91" class="label">Vue  35.9%</text>
   <circle cx="224" cy="87" r="5" fill="#00ADD8" />
