@@ -14,19 +14,19 @@
   </style>
   <text x="24" y="36" class="title">Most used languages</text>
   <clipPath id="bar"><rect x="24" y="54" width="372" height="8" rx="4" /></clipPath>
-  <g clip-path="url(#bar)"><rect x="24" y="54" width="133.446462359342" height="8" fill="#41B883" />
-  <rect x="157.446462359342" y="54" width="125.43754839768604" height="8" fill="#00ADD8" />
-  <rect x="282.884010757028" y="54" width="86.42294461799392" height="8" fill="#3178C6" />
-  <rect x="369.30695537502197" y="54" width="14.004058719545657" height="8" fill="#563D7C" />
-  <rect x="383.3110140945676" y="54" width="12.688985905432355" height="8" fill="#E34C26" /></g>
-  <circle cx="28" cy="87" r="5" fill="#41B883" />
-  <text x="40" y="91" class="label">Vue  35.9%</text>
-  <circle cx="224" cy="87" r="5" fill="#00ADD8" />
-  <text x="236" y="91" class="label">Go  33.7%</text>
+  <g clip-path="url(#bar)"><rect x="24" y="54" width="137.31115130633867" height="8" fill="#00ADD8" />
+  <rect x="161.31115130633867" y="54" width="129.15881145593798" height="8" fill="#41B883" />
+  <rect x="290.4699627622766" y="54" width="80.76215927371348" height="8" fill="#3178C6" />
+  <rect x="371.2321220359901" y="54" width="13.164333952285185" height="8" fill="#563D7C" />
+  <rect x="384.39645598827525" y="54" width="11.603544011724685" height="8" fill="#E34C26" /></g>
+  <circle cx="28" cy="87" r="5" fill="#00ADD8" />
+  <text x="40" y="91" class="label">Go  36.9%</text>
+  <circle cx="224" cy="87" r="5" fill="#41B883" />
+  <text x="236" y="91" class="label">Vue  34.7%</text>
   <circle cx="28" cy="117" r="5" fill="#3178C6" />
-  <text x="40" y="121" class="label">TypeScript  23.2%</text>
+  <text x="40" y="121" class="label">TypeScript  21.7%</text>
   <circle cx="224" cy="117" r="5" fill="#563D7C" />
-  <text x="236" y="121" class="label">CSS  3.8%</text>
+  <text x="236" y="121" class="label">CSS  3.5%</text>
   <circle cx="28" cy="147" r="5" fill="#E34C26" />
-  <text x="40" y="151" class="label">HTML  3.4%</text>
+  <text x="40" y="151" class="label">HTML  3.1%</text>
 </svg>
